@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StockVision Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>📊 StockVision</h1>
+        <div class="live-indicator">
+            <span class="dot"></span> Live Market
+        </div>
+    </header>
+
+    <div class="search-card">
+        <input type="text" id="stockSymbol" placeholder="Enter Stock Symbol (IBM)">
+        <button onclick="loadStock()">Track Stock</button>
+    </div>
+
+    <div class="info-grid">
+        <div class="info-card">
+            <h3>Company</h3>
+            <p id="companyName">--</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Current Price</h3>
+            <p id="stockPrice">--</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Last Updated</h3>
+            <p id="lastUpdated">--</p>
+        </div>
+    </div>
+
+    <div class="chart-card">
+        <canvas id="stockChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
